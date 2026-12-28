@@ -36,7 +36,7 @@ h1 span+span{color:var(--red)}
 .explore:hover .arrow{translate:0 .23em}
 .track{right:var(--pad);bottom:73%;width:8vw;aspect-ratio:2;display:grid;place-content:center;font-size:1.55vw;color:var(--ink);transform:rotate(-13deg)}
 .track:before{content:'';position:absolute;inset:0;background:center/contain no-repeat url(assets/track.svg)}
-.races{padding:5.5vw var(--pad) 6vw}
+.races{padding:5.5vw var(--pad) 0}
 .section-head{justify-content:space-between;align-items:flex-end;padding-bottom:2.9vw;border-bottom:2px solid}
 .section-head .label{margin-bottom:.25vw}
 .slash{margin:0 .55em;color:var(--red);font-weight:900}
@@ -64,11 +64,37 @@ tr{border-bottom:var(--rule)}
 th,td{padding-block:.45em}
 th:first-child{text-align:left}
 .key{font-weight:800;color:#b32609}
+.training{display:grid;grid-template-columns:21% 1fr 23%;gap:4.15vw;align-items:start;padding:4.1vw var(--pad) 4.6vw}
+.training h2{font-family:inherit;margin-top:.35em}
+.approach p{max-width:51ch;text-wrap:pretty}
+.approach p+p,.hypotheses p+p{margin-top:.9em}
+.notes-link{display:inline-flex;align-items:center;gap:.8em;margin-top:1.2em;padding:.45em 0;border-bottom:2px solid var(--red)}
+.notes-link:hover .arrow{translate:0 .2em}
+.training .benchmarks{display:grid;gap:1.45em;margin-top:1.65em;color:#53534e;font-size:.89em}
+.benchmarks strong{display:block;font-weight:730;letter-spacing:-.035em;color:var(--ink);font-size:1.92em;line-height:1.2;margin-bottom:.1em}
+.benchmarks small{font-size:.66em;letter-spacing:-.02em;font-weight:650}
+.benchmarks span{white-space:nowrap}
+.athlete h3{margin:.35em 0 1.3em}
+.training dl{display:grid;grid-template-columns:1fr auto;gap:.48em .6em;margin:0;font-size:.92em;font-variant-numeric:tabular-nums}
+.training dt{color:#53534e}
+.training dd{margin:0;text-align:right;font-weight:700}
 .project{display:grid;grid-template-columns:1fr 1fr;gap:2vw;align-items:center;overflow:hidden;background:var(--ink);color:var(--paper);padding:7vw var(--pad)}
 .project h2{margin:.32em 0 .25em;font-size:7.35vw}
 .project p:not(.label){color:#e2e1da}
 .repo{width:max-content;gap:1.1em;padding-block:.6em;border-bottom:2px solid var(--red);margin-top:1.6em}
 .repo:hover .arrow,h3 a:hover .arrow{translate:.18em -.18em}
+.notes{margin:0 var(--pad);padding-top:5.1vw;display:grid;grid-template-columns:42% 1fr;gap:3.6vw 8vw;align-items:start}
+.question .slash{margin:0}
+.question h2{font:730 clamp(2rem,3.9vw,5.6rem)/1.06 DM,Arial,sans-serif;text-transform:none;letter-spacing:-.045em;margin-top:.55em;text-wrap:balance}
+.hypotheses{max-width:53ch;text-wrap:pretty}
+.references{grid-column:1/-1;border-top:var(--rule)}
+.references ol{list-style:none;padding:0;margin:0;font-size:.91em}
+.references li a{display:grid;grid-template-columns:23% 1fr 27%;gap:2em;align-items:baseline;border-top:var(--rule);padding:1em 0}
+.references li span{text-wrap:pretty}
+.references cite{text-align:right;font-style:normal;color:#53534e;font-size:.92em}
+.references li a:hover span,.notes-link:hover{color:#b62609}
+.references li a:hover span{text-decoration:underline;text-underline-offset:.15em}
+.references .repo{margin:1em 0 2.2em}
 footer.bar{min-height:max(8vw,90px)}
 footer>*{gap:.7em}
 footer div{gap:1.4em}
@@ -77,17 +103,26 @@ footer div{gap:1.4em}
   .identity{top:12%}
   h1{font-size:19.3vw}
   .track{width:10vw;font-size:1.9vw}
-  .race{grid-template-columns:19% 1fr 23%;gap:2.7vw}
-  .plan,.project,.split-sheet{font-size:.96rem}
+  .race,.training{grid-template-columns:19% 1fr 23%;gap:2.7vw}
+  .plan,.project,.split-sheet,.training,.notes{font-size:.96rem}
+  .notes{gap:4vw}
+  .references li a{gap:1em}
   .clock{font-size:6.5vw}
   .project{gap:0;grid-template-columns:54% 46%}
+}
+@media(min-width:721px) and (max-width:1110px){
+  .training{grid-template-columns:14rem 1fr;gap:2rem 6vw}
+  .approach{grid-column:2;grid-row:1/3}
+  .training .benchmarks{gap:.9em;margin-top:1.1em}
+  .athlete h3{margin:0 0 .8em}
 }
 @media(max-width:720px){
   :root{--pad:5.4vw}
   .bar{min-height:61px}
   .mark{width:49px}
-  nav{gap:5vw}
+  nav{gap:3.7vw}
   .label{font-size:clamp(.69rem,2.62vw,.82rem)}
+  header nav.label{font-size:clamp(.625rem,2.82vw,.82rem);letter-spacing:.025em;white-space:nowrap}
   .cover{height:108vw;background:#ccc}
   .runner{width:100%;height:100%;object-fit:cover;object-position:65.5% 50%;mask-image:none;-webkit-mask-image:none}
   .identity{top:7.4%}
@@ -95,7 +130,7 @@ footer div{gap:1.4em}
   .kicker{letter-spacing:.045em;gap:.55em}
   .track{display:none}
   .explore{bottom:0;height:10%;min-height:35px}
-  .races{padding-block:12vw}
+  .races{padding-block:12vw 0}
   .section-head{padding-bottom:6vw}
   .section-head .label{display:none}
   h2{font-size:13.1vw}
@@ -107,10 +142,43 @@ footer div{gap:1.4em}
   .pace{font-size:1rem}
   .split-sheet,.project{grid-template-columns:100%;gap:6vw}
   .split-sheet{padding:0 0 8vw}
+  .training{grid-template-columns:1fr;gap:1.25em;padding-block:9vw 11vw}
+  .training h2{margin:0}
+  .training .benchmarks{grid-template-columns:1fr 1.1fr;gap:.3em;font-size:clamp(.74rem,3.42vw,.9rem)}
+  .benchmarks strong{font-size:1.72em}
+  .training dl{gap:.35em 1em}
+  .athlete h3{margin:.25em 0 .9em}
+  .approach p{max-width:none}
   .project{padding-block:13vw 9vw}
   .project h2{font-size:14.8vw}
   .project img{width:100%}
+  .notes{grid-template-columns:100%;gap:6vw;padding-top:11vw}
+  .question h2{font-size:clamp(2rem,8.8vw,3.3rem)}
+  .hypotheses{max-width:none}
+  .references li a{grid-template-columns:100%;gap:.16em}
+  .references cite{text-align:left}
   footer.bar{min-height:82px}
   footer div{gap:1em}
 }
+@media(max-width:360px){
+  header nav{gap:3vw}
+  header .mark{width:43px}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+
+/* Sponsor credit */
+.credit-bar a{gap:.8em;min-height:44px}
+.credit-bar .arrow{transform:none}
+.credit-bar a:hover,.credit-page a:hover{color:#b62609}
+.credit-page{display:grid;grid-template-columns:44% 56%;margin:0 var(--pad);border-top:2px solid;padding-top:2.6vw}
+.credit-text{align-self:center;padding-right:2vw}
+.credit-page h1{transform:none;margin:.55em 0;font:750 clamp(2rem,5.1vw,7rem)/1.02 DM,Arial,sans-serif;text-transform:none;letter-spacing:-.045em;text-wrap:balance}
+.credit-page img{height:clamp(34vw,74svh,54vw);object-fit:cover;object-position:81% center}
+@media(max-width:720px){
+  .credit-page{grid-template-columns:100%;padding-top:0}
+  .credit-text{padding:11vw 0}
+  .credit-page h1{font-size:8.8vw}
+  .credit-page img{height:auto;aspect-ratio:1.25;object-position:90% center}
+  .credit-page .repo{margin-top:1em}
+  .credit-bar a{gap:.55em}
+}
