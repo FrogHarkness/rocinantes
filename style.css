@@ -134,7 +134,8 @@ footer div{gap:1.4em}
   .kicker{letter-spacing:.045em;gap:.55em}
   .track{display:none}
   .explore{bottom:0;height:10%;min-height:35px}
-  .photo-credit{text-align:center;font-size:clamp(.78rem,3.45vw,.92rem)}
+  .photo-credit{font-size:clamp(.72rem,3.15vw,.86rem)}
+  .photo-credit a{padding-block:6px 15px;min-height:44px}
   .races{padding-block:5vw 0}
   .section-head{padding-bottom:6vw}
   .section-head .label{display:none}
