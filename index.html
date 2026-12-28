@@ -1,15 +1,115 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Rossi Shao — Marathon 2027</title>
-<style>
-@font-face{font-family:Anton;src:url(assets/anton.woff2)}@font-face{font-family:DM;src:url(assets/sans.woff2)}body{margin:0;background:#f6f5ee;color:#161616;font:1rem DM,sans-serif}main{max-width:1250px;margin:auto;padding:3vw}header,section,footer{display:flex;justify-content:space-between;align-items:center;font-weight:700}header{padding:0 0 2vw;font-size:1.1rem;letter-spacing:.06em}h1{background:url(assets/stride.webp) right center/contain no-repeat #e2e2e2;margin:0;padding:3vw 0 3vw 2vw;font:normal clamp(66px,15vw,206px)/1 Anton,Impact,sans-serif;color:#cd2a12}section{border-bottom:1px solid;padding:16px 0;gap:12px}b{font:normal clamp(30px,4vw,58px) Anton,sans-serif}small{display:block;font-size:1rem;font-weight:500}footer{padding-top:2rem}a{color:inherit}@media(max-width:650px){h1{background-size:105%;font-size:17vw}header{font-size:.8rem}small{font-size:.79rem}}
-</style></head><body><main>
-<header><span>ROSSI SHAO</span><span>MARATHON / 2027</span></header>
-<h1>ROSSI<br>SHAO</h1>
-<section><div>Toronto Marathon<small>May 2, 2027</small></div><div><small>Target</small><b>2:49:00</b></div></section>
-<section><div>Mt. Fuji International Marathon<small>2027 · Date to be confirmed</small></div><div><small>Target</small><b>2:32:00</b></div></section>
-<footer><span>Footpath Link</span><a href="https://github.com/FrogHarkness/Footpath-Link">Project on GitHub ↗</a></footer>
-</main></body></html>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rossi Sasai — Marathon Runner</title>
+  <meta name="description" content="My 2027 marathon goals are 2:49:00 in Toronto and 2:32:00 at Mt. Fuji. See my target splits and Footpath Link, the macOS app I built to study foot motion.">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta property="og:title" content="Rossi Sasai — Marathon Runner">
+  <meta property="og:description" content="2027 marathon goals, target splits and Footpath Link.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://rocinantes.site/">
+  <meta property="og:image" content="https://rocinantes.site/assets/cover.jpg">
+  <meta property="og:image:alt" content="Rossi Sasai in print alongside a monochrome study of a runner in motion">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://rocinantes.site/">
+  <link rel="icon" href="assets/rs.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/anton.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24">
+      <path d="M3 12h17M12 3l9 9-9 9" stroke="currentColor" stroke-width="2.4" fill="none"/>
+    </symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a href="#top" aria-label="Rossi Sasai, home"><img src="assets/rs.svg" alt="" class="mark" width="106" height="48"></a>
+    <nav aria-label="Main" class="label">
+      <a href="#races">Race goals</a>
+      <a href="#footpath">Footpath Link</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="cover" aria-labelledby="name">
+      <img class="runner" src="assets/stride.webp" alt="" width="1536" height="1024" fetchpriority="high">
+      <div class="identity">
+        <p class="label kicker">Marathon runner</p>
+        <h1 id="name"><span>Rossi</span> <span>Sasai</span></h1>
+      </div>
+      <a class="label explore" href="#races">2027 season <svg class="arrow down" aria-hidden="true"><use href="#arrow"/></svg></a>
+      <div class="track" aria-hidden="true">42.195</div>
+    </section>
+    <section id="races" class="races" aria-labelledby="goals">
+      <div class="section-head">
+        <h2 id="goals"><span>2027</span> Race goals</h2>
+        <div class="label">Full marathon <span class="slash">/</span> 42.195 km</div>
+      </div>
+      <article class="race">
+        <img class="city" src="assets/toronto.svg" width="245" height="160" alt="">
+        <div class="plan">
+          <p class="label"><time datetime="2027-05-02">May 2, 2027</time> <span class="slash">/</span> Canada</p>
+          <h3><a href="https://www.torontomarathon.com/races/marathon/">Toronto Marathon&nbsp;<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>April is my final month of preparation. I want to keep the early downhills in check, reach halfway in 1:24:30 and still have the legs to hold pace along the lake.</p>
+        </div>
+        <div class="target">
+          <p class="label">Goal time</p>
+          <p class="clock">2:49:00</p>
+          <p class="pace">4:00 <span>/ km</span></p>
+        </div>
+      </article>
+      <article class="race">
+        <img class="city" src="assets/fuji.svg" width="245" height="160" alt="">
+        <div class="plan">
+          <p class="label">2027 date TBA <span class="slash">/</span> Japan</p>
+          <h3><a href="https://en.mtfujimarathon.com/">Mt. Fuji International Marathon&nbsp;<svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a></h3>
+          <p>By November 2027, I want to be ready for 2:32. That means taking about 24 seconds off each kilometre from my Toronto target. The real test is holding that rhythm past 30 km.</p>
+        </div>
+        <div class="target">
+          <p class="label">Goal time</p>
+          <p class="clock">2:32:00</p>
+          <p class="pace">3:36 <span>/ km</span></p>
+        </div>
+      </article>
+      <details>
+        <summary class="label">Compare target splits <span aria-hidden="true"></span></summary>
+        <div class="split-sheet">
+          <p>My checkpoints at an even pace. Each time is calculated from the finish goal and rounded to the nearest second.</p>
+          <table>
+            <caption class="sr-only">Cumulative marathon goal times</caption>
+            <thead><tr><th scope="col">Distance</th><th scope="col">Toronto</th><th scope="col">Mt. Fuji</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 km</th><td>0:20:02</td><td>0:18:01</td></tr>
+              <tr><th scope="row">10 km</th><td>0:40:03</td><td>0:36:01</td></tr>
+              <tr><th scope="row">15 km</th><td>1:00:05</td><td>0:54:02</td></tr>
+              <tr><th scope="row">20 km</th><td>1:20:06</td><td>1:12:03</td></tr>
+              <tr class="key"><th scope="row">Halfway</th><td>1:24:30</td><td>1:16:00</td></tr>
+              <tr><th scope="row">25 km</th><td>1:40:08</td><td>1:30:03</td></tr>
+              <tr><th scope="row">30 km</th><td>2:00:09</td><td>1:48:04</td></tr>
+              <tr><th scope="row">35 km</th><td>2:20:11</td><td>2:06:05</td></tr>
+              <tr><th scope="row">40 km</th><td>2:40:13</td><td>2:24:06</td></tr>
+              <tr class="key"><th scope="row">42.195 km</th><td>2:49:00</td><td>2:32:00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+    <section id="footpath" class="project" aria-labelledby="link-title">
+      <div>
+        <p class="label kicker">Running project</p>
+        <h2 id="link-title">Footpath Link</h2>
+        <p>I built Footpath Link to see how my foot moves through a stride. It reads stored runs from a single Stryd foot pod over Bluetooth. On my Mac, I can replay sampled foot motion in 3D, compare stride cycles and export the data as CSV.</p>
+        <a class="label repo" href="https://github.com/FrogHarkness/Footpath-Link">View on GitHub <svg class="arrow" aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+      <img src="assets/footpath.svg" width="640" height="376" loading="lazy" alt="">
+    </section>
+  </main>
+  <footer class="bar label">
+    <div><img src="assets/rs.svg" alt="" class="mark" width="106" height="48"> Rossi Sasai</div>
+    <a href="#top">Back to top <svg class="arrow up" aria-hidden="true"><use href="#arrow"/></svg></a>
+  </footer>
+</body>
+</html>

@@ -1,4 +1,4 @@
-# Rossi Shao • 2027 marathon season
+# Rossi Sasai • 2027 marathon season
 
 [rocinantes.site](https://rocinantes.site/) is my race calendar and home for [Footpath Link](https://github.com/FrogHarkness/Footpath-Link).
 

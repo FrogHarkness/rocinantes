@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 376" fill="none" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round">
+  <defs>
+    <g id="shoe" fill="#121210">
+      <path d="M-131 21c-5-11-1-22 4-34l8-27c1-7 7-8 12-3 12 13 20 19 37 19 12-1 27-5 34-21l-2-11c-1-3 2-5 5-4l26 8 55 39 23 6c22 6 50 6 60 17 6 6 6 14 1 19l-26 16-92 16-123-4-22-9z"/>
+      <path d="M-141 16c26-2 49 0 77 8 23 6 45 13 84 11C63 33 112 25 136 16c4-1 7 3 6 8-5 13-27 24-57 31-46 11-79 11-116 10-38-2-78 2-92-5-10-4-18-23-20-31z"/>
+      <path d="M-139 24c43-2 64 8 95 13 25 4 42 6 69 3 43-3 88-11 118-19M-134 45c28 7 64 3 82 8 12 3 13 8 43 9m-102-99c9 15 19 23 36 23 20 0 29-4 40-18M-127-12l18-7 25 20 52 16 25 12m-117-4c8-23 22-13 39-6m19 4C-41 19-30-4-10-9l34 5L-2 11l-29 19M-31-47l-8 16 14 7L-9-46m-7 26L-3-40M-3-14l12-18M9-10l11-15M22-6l8-11M133 20c-3-8-12-9-22-9l-22 2-24-8-23-8M59 16l12 4m-24-2 12 5m-25-1 10 4M-21 54c55 6 118-4 145-16"/>
+      <path d="M-23-37c0-4 5-8 9-7L8-30c3 2 3 5 0 8l-5 5c-2 2-4 3-8 1l-21-13z" fill="#f23b13"/>
+    </g>
+  </defs>
+  <g stroke="#f23b13">
+    <use href="#shoe" opacity=".32" transform="translate(143 164) rotate(67)"/>
+    <use href="#shoe" opacity=".48" transform="translate(189 202) rotate(53)"/>
+    <use href="#shoe" opacity=".66" transform="translate(241 231) rotate(38)"/>
+    <use href="#shoe" opacity=".83" transform="translate(304 247) rotate(23)"/>
+    <use href="#shoe" transform="translate(374 251) rotate(9)"/>
+    <use href="#shoe" transform="translate(462 241) rotate(-6)" stroke="#f7f6f1"/>
+  </g>
+</svg>
