@@ -36,7 +36,11 @@ h1 span+span{color:var(--red)}
 .explore:hover .arrow{translate:0 .23em}
 .track{right:var(--pad);bottom:73%;width:8vw;aspect-ratio:2;display:grid;place-content:center;font-size:1.55vw;color:var(--ink);transform:rotate(-13deg)}
 .track:before{content:'';position:absolute;inset:0;background:center/contain no-repeat url(assets/track.svg)}
-.races{padding:5.5vw var(--pad) 0}
+.photo-credit{margin:0 var(--pad);text-align:right;font-size:clamp(.82rem,1.02vw,1.28rem);line-height:1.35;color:#55554f}
+.photo-credit a{display:inline-block;padding-block:max(14px,1.05vw)}
+.photo-credit strong{color:var(--ink);font-weight:750}
+.photo-credit a:hover strong{text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:.24em}
+.races{padding:2vw var(--pad) 0}
 .section-head{justify-content:space-between;align-items:flex-end;padding-bottom:2.9vw;border-bottom:2px solid}
 .section-head .label{margin-bottom:.25vw}
 .slash{margin:0 .55em;color:var(--red);font-weight:900}
@@ -130,7 +134,8 @@ footer div{gap:1.4em}
   .kicker{letter-spacing:.045em;gap:.55em}
   .track{display:none}
   .explore{bottom:0;height:10%;min-height:35px}
-  .races{padding-block:12vw 0}
+  .photo-credit{text-align:center;font-size:clamp(.78rem,3.45vw,.92rem)}
+  .races{padding-block:5vw 0}
   .section-head{padding-bottom:6vw}
   .section-head .label{display:none}
   h2{font-size:13.1vw}
